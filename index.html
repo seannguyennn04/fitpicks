@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FitPick</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+
+
+    <img src="images/output-onlinejpgtools.png" alt="FITPICK Logo" height = 200px id = "fitpick-logo">
+
+
+    <div class="image-row">
+      <div class="fit-option" id="fit1">
+        <!-- <img src="https://via.placeholder.com/150x150?text=Fit+1" alt="Fit 1" /> -->
+      </div>
+
+      <div class ="vs-text" id = "vs-text" style="font-weight: bold;" >VS</div>
+      <div class="fit-option" id="fit2">
+        <!-- <img src="https://via.placeholder.com/150x150?text=Fit+2" alt="Fit 2" /> -->
+      </div>
+    </div>
+
+    <!-- <div class="button-row">
+      <button id="neither">Neither</button>
+    </div> -->
+
+
+    <div class="footer-buttons">
+        
+      <div class="button-row">
+        <button id="neither">Neither</button>
+      </div>
+      <div class="dropdown">
+        <button id="clothing" class="dropdown-btn">Clothing ▼</button>
+        <div id="clothing-menu" class="dropdown-content">
+          <a href="#" data-category="all">All Items</a>
+          <a href="#" data-category="shirts">Shirts</a>
+          <a href="#" data-category="sweaters">Sweaters</a>
+          <a href="#" data-category="pants">Pants</a>
+          <a href="#" data-category="shoes">Shoes</a>
+        </div>
+      </div>
+      <div class="dropdown">
+        <button id="upload-btn" class="dropdown-btn">Upload ▼</button>
+        <div id="upload-menu" class="dropdown-content">
+          <a href="#" data-upload="shirt">Upload Shirt</a>
+          <a href="#" data-upload="sweater">Upload Sweater</a>
+          <a href="#" data-upload="pants">Upload Pants</a>
+          <a href="#" data-upload="shoes">Upload Shoes</a>
+        </div>
+        <input type="file" id="file-input" accept="image/*" style="display: none;">
+      </div>
+
+    </div>
+    <div id="results"></div>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
